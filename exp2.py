@@ -1,0 +1,17 @@
+name=input("enter the name:")
+usn=input("enter the usn:")
+m1=int(input("enter the marks:"))
+m2=int(input("enter the marks:"))
+m3=int(input("enter the marks:"))
+m4=int(input("enter the marks:"))
+total=m1+m2+m3+m4
+avg=total/4
+print("'*\ n--------student details------")
+print("name of the student:",name)
+print("usn of the student:")
+print("course 1 marks",m1)
+print("course 2 marks",m2)
+print("course 3 marks",m3)
+print("course 4 marks",m4)
+print("total marks:",total)
+print("average marks:",avg)
