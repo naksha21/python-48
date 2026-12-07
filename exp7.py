@@ -1,0 +1,8 @@
+a=int(input("enter first number:"))
+b=int(input("enter second number:"))
+print("addition:",a,"+",b,"=",a+b)
+print("multiplication:",a,"*","=",a*b)
+print("division:",a,"/","=",a/b)
+print("floor division:",a,"//",b,"=",a//b)
+print("modulus:",a,"%",b,"=",a%b)
+print("exponantation:",a,"**",b,"=",a**b)
